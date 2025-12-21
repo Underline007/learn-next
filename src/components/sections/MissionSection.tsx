@@ -1,4 +1,3 @@
-// app/components/sections/mission-section.tsx
 "use client";
 
 import Image from "next/image";
